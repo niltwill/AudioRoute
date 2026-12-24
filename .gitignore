@@ -1,0 +1,11 @@
+build/
+dist/
+*.elf
+*.nso
+*.nsp
+*.npdm
+*.nacp
+*.ovl
+*.map
+*.lst
+AudioRoute.zip
