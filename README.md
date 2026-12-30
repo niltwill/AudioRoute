@@ -128,7 +128,7 @@ container and uploads `dist/` as an artifact.
 
 ## Installation
 
-Copy the contents of the latest `AudioDist` release (zip file) to the SD card root:
+Copy the contents of the latest `AudioRoute` release (zip file) to the SD card root:
 
 ```
 switch/.overlays/AudioRoute.ovl

@@ -17,7 +17,7 @@ INCLUDES := ../common
 
 APP_TITLE   := AudioRoute
 APP_AUTHOR  := niltwill
-APP_VERSION := 1.0.0
+APP_VERSION := 1.0.1
 NO_ICON     := 1
 
 #---------------------------------------------------------------------------------
@@ -114,7 +114,7 @@ all: $(OUTPUT).ovl
 
 $(OUTPUT).ovl: $(OUTPUT).elf $(OUTPUT).nacp
 	@elf2nro $< $@ --nacp=$(OUTPUT).nacp
-	@printf 'ULTR' >> $@
+	@printf '$(ULTRA_SIGNATURE)' >> $@
 	@echo "built ... $(notdir $(OUTPUT).ovl)"
 
 $(OUTPUT).elf: $(OFILES)
